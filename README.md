@@ -15,7 +15,7 @@ npm run dev
 npm run build
 ```
 
-Articles live in `src/content/writing` as Markdown files. The site is built with Astro and published through GitHub Pages.
+Articles live in `src/content/writing` as Markdown files. After adding or retitling an article, run `npm run images:essays` to make its social preview image in `public/og/`, and commit it. The site is built with Astro and published through GitHub Pages.
 
 ## Content and licence
 

@@ -9,7 +9,8 @@
     "preview": "astro preview",
     "check": "astro check",
     "check:links": "node scripts/check-external-links.mjs",
-    "validate": "node scripts/validate-site.mjs"
+    "validate": "node scripts/validate-site.mjs",
+    "images:essays": "node scripts/generate-essay-images.mjs"
   },
   "dependencies": {
     "@astrojs/rss": "4.0.19",
@@ -19,6 +20,7 @@
   },
   "devDependencies": {
     "@astrojs/check": "0.9.10",
+    "opentype.js": "2.0.0",
     "typescript": "5.9.3"
   }
 }

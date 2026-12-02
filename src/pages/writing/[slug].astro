@@ -1,6 +1,8 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { getCollection, render, type CollectionEntry } from 'astro:content';
+import fs from 'node:fs';
+import path from 'node:path';
 import { descriptionRepeatsOpening, readingTime } from '../../utils/writing';
 
 export async function getStaticPaths() {
@@ -20,6 +22,8 @@ const metaTitle = entry.data.seoTitle || entry.data.title;
 const metaDescription = entry.data.seoDescription || entry.data.description;
 const canonical = `/writing/${entry.id}/`;
 const showDescription = !descriptionRepeatsOpening(entry.data.description, entry.body);
+// Share image made by `npm run images:essays`; without one the page falls back to a text-only card.
+const shareImage = fs.existsSync(path.join(process.cwd(), 'public/og', `${entry.id}.jpg`)) ? `/og/${entry.id}.jpg` : null;
 const articleSchema = {
   '@context': 'https://schema.org',
   '@type': 'BlogPosting',
@@ -33,7 +37,7 @@ const articleSchema = {
 };
 ---
 
-<BaseLayout title={metaTitle} description={metaDescription} canonical={canonical} type="article" image={null}>
+<BaseLayout title={metaTitle} description={metaDescription} canonical={canonical} type="article" image={shareImage} imageAlt={entry.data.title} imageWidth={1200} imageHeight={630}>
   <script is:inline slot="head" type="application/ld+json" set:html={JSON.stringify(articleSchema)} />
   <article>
     <header class="article-header reading-shell">

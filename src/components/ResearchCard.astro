@@ -5,13 +5,12 @@ interface Props {
   status: string;
   tags: string[];
   href: string;
-  index: number;
 }
-const { title, summary, status, tags, href, index } = Astro.props;
+const { title, summary, status, tags, href } = Astro.props;
 ---
 
 <a class="research-card" href={href}>
-  <div class="card-meta"><span>{String(index).padStart(2, '0')}</span><span>{status}</span></div>
+  <div class="card-meta"><span>{status}</span></div>
   <h3>{title}</h3>
   <p>{summary}</p>
   <div class="tag-row">{tags.map((tag) => <span>{tag}</span>)}</div>

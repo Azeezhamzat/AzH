@@ -65,8 +65,8 @@ for (const file of htmlFiles) {
     });
   }
 
-  if (route.startsWith('/writing/') && route !== '/writing/' && /<meta property="og:image"/.test(html)) {
-    failures.push(`${route}: article unexpectedly inherited the site-wide social image`);
+  if (route.startsWith('/writing/') && route !== '/writing/' && !html.includes(`https://azeezhamzat.com/og${route.replace(/^\/writing/, '').replace(/\/$/, '')}.jpg`)) {
+    failures.push(`${route}: missing its own social image (run npm run images:essays)`);
   }
 
   if (!route.startsWith('/writing/') && !noindex && route !== '/404.html' && !html.includes('https://azeezhamzat.com/og.jpg')) {

@@ -5,11 +5,9 @@ description: "A data-led review of access, research capacity, digital transforma
 seoDescription: "A data-led review of access, research capacity, digital transformation, and regional cooperation in African higher education."
 published: 2024-07-09
 updated: 2026-08-23
-category: "Research Analysis"
+category: "African Development"
 tags: ["Higher Education", "Data Analysis", "Africa"]
-readingTime: "8 min read"
 coverTone: ochre
-featured: false
 ---
 
 *Originally published in July 2024. Substantially reviewed and updated in August 2026 using current UNESCO, African Union, and World Bank sources. Figures below retain their source dates so that unlike measures are not presented as though they describe the same year.*

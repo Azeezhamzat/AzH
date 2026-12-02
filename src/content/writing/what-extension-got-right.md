@@ -4,11 +4,9 @@ seoTitle: "What Agricultural Extension Got Right"
 description: "Agricultural extension was slow, inefficient, and underfunded. It also distributed knowledge through human networks in ways that preserved local variation. AI advisory platforms are faster and wider-reaching, but the architecture is different in ways that matter."
 seoDescription: "What agricultural extension preserved through human networks, and what digital advisory systems can lose when they scale uniform recommendations."
 published: 2026-03-01
-category: "Insights"
+category: "Technology and Knowledge"
 tags: ["Agriculture","AI Ethics","Collective Intelligence","Knowledge Systems"]
-readingTime: "7 min read"
 coverTone: plum
-featured: false
 ---
 *Before I studied collective intelligence or AI, I studied crops. This post is about what I learned from the older system, and what I think the newer one is forgetting.*
 

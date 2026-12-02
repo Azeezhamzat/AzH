@@ -4,11 +4,9 @@ seoTitle: "Why Collective Intelligence Matters"
 description: "An introduction to collective intelligence: how groups can become more capable than individuals, and why they sometimes fail."
 seoDescription: "An introduction to collective intelligence, how groups can become more capable than individuals, and why they sometimes fail."
 published: 2025-09-20
-category: "Insights"
+category: "Collective Intelligence"
 tags: ["Collective Intelligence","Group Decision-Making"]
-readingTime: "6 min read"
 coverTone: ochre
-featured: false
 ---
 When I studied crop and environmental protection in Nigeria, I learned about keystone species, organisms whose impact on their ecosystem is disproportionately large relative to their abundance. Remove a single species, and entire ecosystems can collapse or transform. The classic example: when sea otters were hunted nearly to extinction along the Pacific coast, sea urchin populations exploded, devastating kelp forests and transforming the entire marine ecosystem.
 

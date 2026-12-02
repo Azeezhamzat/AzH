@@ -3,11 +3,9 @@ title: "Are You a Migrant or a Traveller?"
 description: "In life's inevitable transitions, two approaches emerge: moving reactively as a migrant, or moving intentionally as a traveller. Which mindset guides yours?"
 seoDescription: "A reflection on reactive and intentional movement, and the conditions that let people shift from surviving a journey to shaping it."
 published: 2024-11-09
-category: "Systems Thinking"
+category: "Reflections"
 tags: ["Futures Literacy","Mindset"]
-readingTime: "7 min read"
 coverTone: plum
-featured: false
 ---
 In December 2020, I stood in Istanbul's airport on a layover, somewhere between the life I'd left in Nigeria and a master's programme in Morocco I wasn't sure I'd survive. My wife's message glowed on my phone: "We believe in you." I was carrying one suitcase and a decision that looked, from certain angles, like the worst I'd ever made. I had left a stable job at Olam in the middle of a global pandemic to study something called Collective Intelligence at a university I'd never visited, in a country where I didn't speak the language.
 

@@ -3,11 +3,9 @@ title: "The Myth of the Neutral Tool"
 description: "Every tool comes with a story about itself: I'm just a tool, I don't have opinions. But tools frame problems, foreground certain information, and make some questions easy to ask while making others invisible. The neutrality claim doesn't survive contact with context."
 seoDescription: "Tools frame problems, privilege certain information, and make some questions easier to ask than others. Neutrality does not survive context."
 published: 2026-04-20
-category: "Insights"
+category: "Technology and Knowledge"
 tags: ["AI Ethics","Systems Thinking","Knowledge Systems","Collective Intelligence"]
-readingTime: "7 min read"
 coverTone: clay
-featured: false
 ---
 There is a claim about tools that most of us accept without ever examining it: that a tool is neutral, and only its use is good or bad. The hammer takes no view on whether you build a house or break a window. The spreadsheet is indifferent to what goes in the cells. On this account the tool stays innocent, and the responsibility belongs entirely to whoever picks it up.
 

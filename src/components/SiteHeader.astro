@@ -1,7 +1,7 @@
 ---
 const pathname = Astro.url.pathname;
 const navItems = [
-  { href: '/#about', label: 'About', active: pathname === '/' },
+  { href: '/#about', label: 'About', active: false },
   { href: '/research/', label: 'Research', active: pathname.startsWith('/research') },
   { href: '/projects/constellation/', label: 'Building', active: pathname.startsWith('/projects') },
   { href: '/publications/', label: 'Publications', active: pathname.startsWith('/publications') },

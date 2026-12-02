@@ -3,11 +3,9 @@ title: "Letters Across Time"
 description: "An honest conversation with myself across time, inspired by a book called Dear Me. Writing to the version of me who landed in Morocco in 2020, uncertain and far from home, and to the future self who would move beyond the crossroads where I then stood."
 seoDescription: "A personal conversation across time, from arriving in Morocco in 2020 to imagining the self who would eventually move beyond that crossroads."
 published: 2024-12-10
-category: "Academic Reflections"
+category: "Reflections"
 tags: ["Reflections","Futures Literacy","PhD Journey"]
-readingTime: "7 min read"
 coverTone: clay
-featured: false
 ---
 There is something profoundly intimate about writing a letter to yourself. The pen hesitates over the paper, or the fingers pause over the keys, as you work out how to address the person you know best and sometimes understand least: you.
 

@@ -13,9 +13,7 @@ const writing = defineCollection({
     updated: z.coerce.date().optional(),
     category: z.string(),
     tags: z.array(z.string()),
-    readingTime: z.string(),
     coverTone: z.enum(['ochre', 'sage', 'blue', 'clay', 'plum']),
-    featured: z.boolean().default(false),
   }),
 });
 

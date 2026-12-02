@@ -3,11 +3,9 @@ title: "Rethinking Africa's Health Systems for Sustainable Resilience"
 seoTitle: "Rethinking Africa's Health Systems"
 description: "Addressing systemic gaps, workforce challenges, and the need for local production in building stronger healthcare infrastructure across the continent."
 published: 2025-04-15
-category: "Insights"
+category: "African Development"
 tags: ["Health Systems","Africa"]
-readingTime: "12 min read"
 coverTone: blue
-featured: false
 ---
 *Originally published in the UM6P In Momentum magazine, Issue #05, April 2025, during my time as Outreach Officer at UM6P's Africa Initiative.*
 

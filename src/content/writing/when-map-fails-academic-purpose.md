@@ -3,11 +3,9 @@ title: "When the Map Fails: Navigating Academic Purpose"
 description: "A reflective exploration of academic disorientation and finding deeper meaning in scholarly life. Originally published in Times of UM6P."
 seoDescription: "A reflection on academic disorientation, uncertainty, and recovering a deeper sense of purpose in scholarly life."
 published: 2025-04-23
-category: "Academic Reflections"
+category: "Reflections"
 tags: ["PhD Journey","Scholarly Life","Academic Purpose"]
-readingTime: "12 min read"
 coverTone: sage
-featured: false
 ---
 *Originally published on <a href="https://timesofum6p.com/when-the-map-fails-navigating-academic-purpose/" target="_blank" rel="noopener">Times of UM6P</a> during my time at UM6P's Africa Initiative.*
 

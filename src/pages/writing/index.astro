@@ -2,15 +2,16 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import WritingCard from '../../components/WritingCard.astro';
 import { getCollection } from 'astro:content';
+import { readingTime } from '../../utils/writing';
 
-const description = 'Essays and field notes by Azeez Hamzat on collective intelligence, knowledge systems, agriculture, technology, and academic life.';
+const description = 'Essays by Azeez Hamzat on collective intelligence, knowledge systems, agriculture, technology, and academic life.';
 const entries = (await getCollection('writing')).sort((a, b) => b.data.published.valueOf() - a.data.published.valueOf());
 const categories = [...new Set(entries.map((entry) => entry.data.category))];
 ---
 
 <BaseLayout title="Writing" description={description} canonical="/writing/">
   <header class="page-hero shell">
-    <p class="eyebrow">Writing and field notes</p>
+    <p class="eyebrow">Writing</p>
     <h1 class="page-title">Ideas in <span class="accent">motion</span></h1>
     <p class="lede">Essays on collective intelligence, knowledge systems, technology, agriculture, and the questions that remain unfinished.</p>
   </header>
@@ -25,7 +26,7 @@ const categories = [...new Set(entries.map((entry) => entry.data.category))];
     </div>
     <p class="result-count" data-result-count aria-live="polite">{entries.length} essays</p>
     <div class="writing-grid" data-writing-grid>
-      {entries.map((entry) => <WritingCard id={entry.id} {...entry.data} />)}
+      {entries.map((entry) => <WritingCard id={entry.id} {...entry.data} readingTime={readingTime(entry.body)} />)}
     </div>
     <div class="empty-state" data-empty-state hidden><p>No essays match that search yet.</p><button type="button" class="button" data-clear-search>Clear filters</button></div>
   </section>

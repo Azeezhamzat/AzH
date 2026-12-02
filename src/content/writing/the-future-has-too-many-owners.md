@@ -3,11 +3,9 @@ title: "The Future Has Too Many Owners"
 description: "Rivals increasingly depend on shared forecasts, standards, and infrastructures while competing to make their preferred tomorrow feel inevitable. What happens when the future becomes a commons?"
 seoDescription: "An essay on coopetition, futures, shared forecasts, and the struggle to govern tomorrow as an anticipatory commons."
 published: 2026-08-24
-category: "Insights"
+category: "Governance and Futures"
 tags: ["Coopetition","Futures","Collective Intelligence","Institutions"]
-readingTime: "7 min read"
 coverTone: plum
-featured: true
 ---
 Imagine a drought council in 2041.
 

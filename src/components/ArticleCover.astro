@@ -6,11 +6,15 @@ interface Props {
   compact?: boolean;
 }
 const { title, category, tone, compact = false } = Astro.props;
+
+// Give each essay its own arrangement so covers with the same tone still differ.
+const hash = [...title].reduce((total, char) => (total * 31 + char.charCodeAt(0)) >>> 0, 7);
+const variant = hash % 4;
 ---
 
-<div class:list={['article-cover', `tone-${tone}`, { compact }]} aria-hidden="true">
-  <span class="cover-label">Field notes · {category}</span>
-  <span class="cover-title">{title}</span>
+<div class:list={['article-cover', `tone-${tone}`, `variant-${variant}`, { compact }]} aria-hidden="true">
+  <span class="cover-label">{category}</span>
+  {!compact && <span class="cover-title">{title}</span>}
   <span class="cover-orbit orbit-one"></span>
   <span class="cover-orbit orbit-two"></span>
   <span class="cover-node node-one"></span>
@@ -19,8 +23,8 @@ const { title, category, tone, compact = false } = Astro.props;
 </div>
 
 <style>
-  .article-cover { --cover-a:#aa7d2c; --cover-b:#34291b; position: relative; min-height: 400px; padding: clamp(1.5rem, 5vw, 4rem); display: flex; flex-direction: column; justify-content: space-between; overflow: hidden; border-radius: 9px; background: linear-gradient(135deg, var(--cover-b), #14171c 75%); color: #f3eee2; isolation: isolate; }
-  .article-cover::before { content: ''; position: absolute; inset: 0; z-index: -2; background: radial-gradient(circle at 76% 30%, color-mix(in srgb, var(--cover-a) 48%, transparent), transparent 44%); }
+  .article-cover { --cover-a:#aa7d2c; --cover-b:#34291b; --gx: 76%; --gy: 30%; position: relative; min-height: 400px; padding: clamp(1.5rem, 5vw, 4rem); display: flex; flex-direction: column; justify-content: space-between; overflow: hidden; border-radius: 9px; background: linear-gradient(135deg, var(--cover-b), #14171c 75%); color: #f3eee2; isolation: isolate; }
+  .article-cover::before { content: ''; position: absolute; inset: 0; z-index: -2; background: radial-gradient(circle at var(--gx) var(--gy), color-mix(in srgb, var(--cover-a) 48%, transparent), transparent 44%); }
   .article-cover::after { content: ''; position: absolute; inset: 0; z-index: -1; opacity: .22; background-image: linear-gradient(rgba(255,255,255,.05) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.05) 1px, transparent 1px); background-size: 36px 36px; mask-image: linear-gradient(115deg, transparent 18%, black); }
   .tone-sage { --cover-a:#8ba38a; --cover-b:#1c312a; }
   .tone-blue { --cover-a:#7897aa; --cover-b:#1c2934; }
@@ -35,9 +39,30 @@ const { title, category, tone, compact = false } = Astro.props;
   .node-one { right: 22%; top: 17%; }
   .node-two { right: 8%; top: 43%; }
   .node-three { right: 37%; top: 8%; }
-  .compact { min-height: 240px; padding: 1.5rem; }
-  .compact .cover-title { max-width: 90%; font-size: clamp(1.65rem, 3vw, 2.45rem); }
+
+  /* Arrangements */
+  .variant-1 { --gx: 24%; --gy: 70%; }
+  .variant-1 .orbit-one { right: auto; left: -90px; top: auto; bottom: -140px; }
+  .variant-1 .orbit-two { right: auto; left: -170px; top: auto; bottom: -230px; }
+  .variant-1 .node-one { right: auto; left: 18%; top: auto; bottom: 22%; }
+  .variant-1 .node-two { right: auto; left: 40%; top: auto; bottom: 10%; }
+  .variant-1 .node-three { right: auto; left: 8%; top: auto; bottom: 48%; }
+  .variant-2 { --gx: 52%; --gy: 100%; }
+  .variant-2 .orbit-one { right: 50%; top: 55%; transform: translateX(50%); }
+  .variant-2 .orbit-two { right: 50%; top: 35%; transform: translateX(50%); }
+  .variant-2 .node-one { right: 30%; top: 62%; }
+  .variant-2 .node-two { right: 64%; top: 78%; }
+  .variant-2 .node-three { right: 12%; top: 84%; }
+  .variant-3 { --gx: 88%; --gy: 82%; }
+  .variant-3 .orbit-one { top: auto; bottom: -160px; right: -60px; }
+  .variant-3 .orbit-two { width: 240px; height: 240px; top: -120px; right: auto; left: 30%; opacity: .45; }
+  .variant-3 .node-one { right: 14%; top: auto; bottom: 30%; }
+  .variant-3 .node-two { right: 34%; top: auto; bottom: 14%; }
+  .variant-3 .node-three { right: auto; left: 44%; top: 26%; }
+
+  .compact { min-height: 150px; padding: 1.25rem 1.5rem; }
   .compact .orbit-one { width: 220px; height: 220px; }
   .compact .orbit-two { width: 320px; height: 320px; }
-  @media (max-width: 680px) { .article-cover { min-height: 360px; } .compact { min-height: 220px; } }
+  .compact.variant-3 .orbit-two { width: 180px; height: 180px; }
+  @media (max-width: 680px) { .article-cover { min-height: 360px; } .compact { min-height: 130px; } }
 </style>

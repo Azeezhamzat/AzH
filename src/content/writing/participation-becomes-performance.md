@@ -3,11 +3,9 @@ title: "When Participation Becomes Performance"
 description: "A community is gathered, invited to share views, carefully documented, thanked. Then the project proceeds exactly as it would have without them. The consultation happened. The participation did not. On the gap between having a voice and having influence."
 seoDescription: "Why consultation can create the appearance of participation without giving communities meaningful influence over decisions."
 published: 2026-05-10
-category: "Systems Thinking"
+category: "Governance and Futures"
 tags: ["Governance","Knowledge Systems","Africa"]
-readingTime: "5 min read"
 coverTone: sage
-featured: true
 ---
 There is a particular kind of meeting I have sat in many times. A community is gathered. An organisation has come to consult them. Flip charts appear. People are invited to share their views, and they do, sometimes for hours. Notes are taken. Everyone thanks everyone. And then the project proceeds more or less exactly as it would have without the meeting.
 

@@ -3,11 +3,9 @@ title: "What I Got Wrong About Collective Intelligence"
 description: "I started out believing groups aggregate wisdom, that diversity was a reliable good, and that collective intelligence was about intelligence. Study and fieldwork corrected most of this. Here is what I got wrong, and what replaced it."
 seoDescription: "How study and fieldwork changed my assumptions about group wisdom, diversity, intelligence, and the conditions that make collaboration work."
 published: 2026-05-01
-category: "Insights"
+category: "Collective Intelligence"
 tags: ["Collective Intelligence","Research Reflections","Group Decision-Making"]
-readingTime: "5 min read"
 coverTone: blue
-featured: true
 ---
 When I started studying collective intelligence, I believed something that now embarrasses me slightly. I believed that more minds were better than fewer, that diversity was a reliable good, and that the main obstacle to smarter groups was simply getting enough of the right people into the room. Aggregate enough perspectives, I thought, and wisdom would emerge more or less on its own.
 

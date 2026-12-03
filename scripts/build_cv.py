@@ -190,7 +190,7 @@ set_font(role.add_run("Doctoral Researcher in Collective Intelligence and Group 
 contact = document.add_paragraph()
 contact.paragraph_format.space_after = Pt(8)
 set_font(contact.add_run("Dublin, Ireland  |  "), 9.5, SOFT)
-add_hyperlink(contact, "Email", "mailto:azeezhamzat@yahoo.com")
+add_hyperlink(contact, "Email", "mailto:azeezhamzat3@gmail.com")
 set_font(contact.add_run("  |  "), 9.5, SOFT)
 add_hyperlink(contact, "Website", "https://azeezhamzat.com")
 set_font(contact.add_run("  |  "), 9.5, SOFT)

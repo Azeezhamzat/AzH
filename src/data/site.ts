@@ -74,7 +74,7 @@ export const publications = [
 export const education = [
   {
     period: '2025 to present',
-    degree: 'PhD, Collective Intelligence and Group Decision-Making',
+    degree: 'PhD, AI-facilitated Collective Intelligence',
     institution: 'TCD-TUD SOHAM Centre · Dublin',
     note: 'Doctoral fellowship examining information diversity, influence, and collective accuracy in group decision-making, including when AI becomes part of the process.',
   },
@@ -99,3 +99,5 @@ export const services = {
   // GoatCounter site code (the part before .goatcounter.com): turns on private, cookie-free visitor counts.
   goatcounterCode: 'azeezhamzat',
 };
+
+export const contactEmail = 'azeezhamzat3@gmail.com';

@@ -1,4 +1,5 @@
 ---
+import { contactEmail } from '../data/site';
 const year = new Date().getFullYear();
 ---
 
@@ -9,7 +10,7 @@ const year = new Date().getFullYear();
       <p class="footer-statement">How can groups make better decisions without losing the knowledge that makes them diverse?</p>
     </div>
     <div class="footer-meta">
-      <a href="mailto:azeezhamzat@yahoo.com">Email</a>
+      <a href={`mailto:${contactEmail}`}>Email</a>
       <a href="https://www.linkedin.com/in/azeezhamzat" target="_blank" rel="noreferrer">LinkedIn</a>
       <a href="https://orcid.org/0009-0007-8804-0283" target="_blank" rel="noreferrer">ORCID</a>
       <span>© {year} Azeez Adewale Hamzat</span>

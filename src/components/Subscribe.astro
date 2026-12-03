@@ -1,0 +1,28 @@
+---
+// Email signup for new essays, through Buttondown. Renders nothing until services.buttondownUsername is set in src/data/site.ts.
+import { services } from '../data/site';
+
+const username = services.buttondownUsername.trim();
+const id = `subscribe-email-${Math.random().toString(36).slice(2, 8)}`;
+---
+
+{username && (
+  <form class="subscribe" action={`https://buttondown.com/api/emails/embed-subscribe/${username}`} method="post">
+    <label for={id}>Get new essays by email</label>
+    <div class="subscribe-row">
+      <input id={id} type="email" name="email" autocomplete="email" placeholder="you@example.com" required />
+      <button class="button button-primary" type="submit">Subscribe</button>
+    </div>
+    <input type="hidden" name="embed" value="1" />
+    <p>Sent through Buttondown. You can unsubscribe at any time.</p>
+  </form>
+)}
+
+<style>
+  .subscribe { padding: 1.6rem 1.75rem; border: 1px solid var(--line); border-radius: 9px; background: var(--surface); }
+  label { display: block; margin-bottom: .9rem; font-family: var(--serif); font-size: 1.45rem; letter-spacing: -.02em; }
+  .subscribe-row { display: flex; flex-wrap: wrap; gap: .6rem; }
+  input { flex: 1 1 15rem; min-height: 2.9rem; padding: 0 .95rem; border: 1px solid var(--line); border-radius: 6px; background: var(--bg); color: var(--ink); font: inherit; }
+  input:focus-visible { outline: 2px solid var(--gold-strong); outline-offset: 2px; }
+  p { margin: .85rem 0 0; color: var(--ink-muted); font-size: .82rem; }
+</style>

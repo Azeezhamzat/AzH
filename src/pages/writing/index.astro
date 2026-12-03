@@ -7,6 +7,7 @@ import { readingTime } from '../../utils/writing';
 const description = 'Essays and field notes by Azeez Hamzat on collective intelligence, knowledge systems, agriculture, technology, and academic life.';
 const entries = (await getCollection('writing')).sort((a, b) => b.data.published.valueOf() - a.data.published.valueOf());
 const categories = [...new Set(entries.map((entry) => entry.data.category))];
+import Subscribe from '../../components/Subscribe.astro';
 ---
 
 <BaseLayout title="Writing" description={description} canonical="/writing/">
@@ -29,6 +30,7 @@ const categories = [...new Set(entries.map((entry) => entry.data.category))];
       {entries.map((entry) => <WritingCard id={entry.id} {...entry.data} readingTime={readingTime(entry.body)} />)}
     </div>
     <div class="empty-state" data-empty-state hidden><p>No essays match that search yet.</p><button type="button" class="button" data-clear-search>Clear filters</button></div>
+    <div class="writing-subscribe"><Subscribe /></div>
   </section>
 
   <script>
@@ -81,6 +83,7 @@ const categories = [...new Set(entries.map((entry) => entry.data.category))];
   .page-hero { padding: clamp(4rem, 7vw, 6.25rem) 0 clamp(3.25rem, 5vw, 4.75rem); }
   .page-hero .lede { margin: 2rem 0 0; }
   .writing-section { padding-bottom: clamp(4.5rem, 8vw, 7rem); }
+  .writing-subscribe:not(:empty) { max-width: 720px; margin-top: clamp(3rem, 6vw, 4.5rem); }
   .writing-tools { display: flex; align-items: center; justify-content: space-between; gap: 1.2rem; padding: 1.2rem 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
   .search-field { min-width: min(100%, 280px); display: flex; align-items: center; gap: .6rem; padding: .55rem .75rem; border: 1px solid var(--line); border-radius: 4px; background: var(--surface); color: var(--ink-muted); }
   .search-field input { width: 100%; border: 0; outline: 0; background: transparent; color: var(--ink); }

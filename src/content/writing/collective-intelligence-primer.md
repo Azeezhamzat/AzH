@@ -84,7 +84,7 @@ Understanding collective intelligence bears directly on whether we can solve pro
 
 Anyone working with groups, managing teams, facilitating discussions, designing platforms, teaching, running organisations, navigates these dynamics. The question is whether we do it well or poorly, intentionally or haphazardly, with insight or through trial and error. Understanding these patterns might help us design better conditions for collective intelligence to emerge. Not because there are simple formulas, there aren't, but because understanding the dynamics helps us create more favourable conditions.
 
-If you're wrestling with these questions in your work, I'd genuinely like to hear about it. What makes your teams or communities smarter together? Where does collective intelligence break down? What role does technology play? These conversations shape my thinking. Connect with me on <a href="https://linkedin.com/in/azeezhamzat" target="_blank" rel="noopener noreferrer">LinkedIn</a>, <a href="https://twitter.com/Azeez_A_Hamzat" target="_blank" rel="noopener noreferrer">Twitter/X</a>, or via [email](mailto:azeezhamzat@yahoo.com).
+If you're wrestling with these questions in your work, I'd genuinely like to hear about it. What makes your teams or communities smarter together? Where does collective intelligence break down? What role does technology play? These conversations shape my thinking. Connect with me on <a href="https://linkedin.com/in/azeezhamzat" target="_blank" rel="noopener noreferrer">LinkedIn</a>, <a href="https://twitter.com/Azeez_A_Hamzat" target="_blank" rel="noopener noreferrer">Twitter/X</a>, or via [email](mailto:azeezhamzat3@gmail.com).
 
 ---
 

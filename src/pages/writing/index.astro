@@ -4,14 +4,14 @@ import WritingCard from '../../components/WritingCard.astro';
 import { getCollection } from 'astro:content';
 import { readingTime } from '../../utils/writing';
 
-const description = 'Essays by Azeez Hamzat on collective intelligence, knowledge systems, agriculture, technology, and academic life.';
+const description = 'Essays and field notes by Azeez Hamzat on collective intelligence, knowledge systems, agriculture, technology, and academic life.';
 const entries = (await getCollection('writing')).sort((a, b) => b.data.published.valueOf() - a.data.published.valueOf());
 const categories = [...new Set(entries.map((entry) => entry.data.category))];
 ---
 
 <BaseLayout title="Writing" description={description} canonical="/writing/">
   <header class="page-hero shell">
-    <p class="eyebrow">Writing</p>
+    <p class="eyebrow">Writing and field notes</p>
     <h1 class="page-title">Ideas in <span class="accent">motion</span></h1>
     <p class="lede">Essays on collective intelligence, knowledge systems, technology, agriculture, and the questions that remain unfinished.</p>
   </header>

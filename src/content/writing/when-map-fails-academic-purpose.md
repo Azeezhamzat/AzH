@@ -21,19 +21,19 @@ We live in an age of unprecedented guidance. GPS directs our travels, algorithms
 
 > **The Modern Academic Paradox.** Yet beneath this abundance of information lurks a curious irony: never have we been so precisely located in the external world, yet so frequently disconnected from our internal compass. We know exactly where we stand on the map, but not always in our lives. This disconnect is particularly poignant in doctoral research, where the pressure to produce measurable outputs can obscure the deeper purpose that initially drew many to their field of study.
 
-## Migrant or Traveler: Which One Are You?
+## Migrant or Traveller: Which One Are You?
 
-When we feel this disconnection, this lostness, we typically respond in one of two ways. Understanding these patterns can help us recognize which path we're on and whether it's serving our deeper academic purpose.
+When we feel this disconnection, this lostness, we typically respond in one of two ways. Understanding these patterns can help us recognise which path we're on and whether it's serving our deeper academic purpose.
 
 **The Academic Migrant.** Many of us become what I call migrants of modern academic life. We move reactively, pushed forward by deadlines, expectations, and circumstances beyond our control. We rush from one obligation to the next, extinguishing fires and responding to demands. For PhD students, this might mean chasing publication requirements or conference deadlines without reconnecting to the questions that once fascinated them. We're in motion, certainly, but the motion is largely reactive: a response to external forces rather than internal direction.
 
-**The Academic Traveler.** The alternative path is that of the traveler. Travelers move with intention and curiosity, guided by an inner compass even when the terrain is unfamiliar. They aren't immune to external pressures, but these pressures don't dictate their journey. A researcher with a traveler's mindset pursues questions because they matter, not merely because they'll yield publications. A student embraces difficulty to transform their understanding, beyond merely earning credentials. The distinction isn't about what we do, but how and why we do it.
+**The Academic Traveller.** The alternative path is that of the traveller. Travellers move with intention and curiosity, guided by an inner compass even when the terrain is unfamiliar. They aren't immune to external pressures, but these pressures don't dictate their journey. A researcher with a traveller's mindset pursues questions because they matter, not merely because they'll yield publications. A student embraces difficulty to transform their understanding, beyond merely earning credentials. The distinction isn't about what we do, but how and why we do it.
 
 ## Signs You've Lost Your Academic Compass
 
 How do you know if you've slipped into the migrant pattern and lost your way? The signals are often quiet but persistent, manifesting in subtle shifts in how we experience our scholarly work.
 
-**Hollow Achievement.** You achieve goals that once seemed important, yet satisfaction remains curiously elusive. You publish in that prestigious journal or receive that grant, only to find yourself asking, "Is this all?" after reaching benchmarks you once thought would bring fulfillment.
+**Hollow Achievement.** You achieve goals that once seemed important, yet satisfaction remains curiously elusive. You publish in that prestigious journal or receive that grant, only to find yourself asking, "Is this all?" after reaching benchmarks you once thought would bring fulfilment.
 
 **Decision Paralysis.** Decisions become increasingly difficult, especially those that require clarity about what truly matters to you. Without a functioning internal compass, choices about which research direction to pursue or which collaboration to prioritise can make every crossroads feel like a shot in the dark.
 
@@ -51,19 +51,19 @@ History suggests that creative breakthroughs, scientific discoveries, and person
 
 ### Zoom Out: See the System, Not Just the Data
 
-The traveler's advantage lies partly in perspective: the ability to see the broader landscape a research question traverses alongside the question itself. When we feel lost in our academic work, we're often zoomed in too close, fixated on immediate concerns such as data collection, analysis, and writing without seeing their context.
+The traveller's advantage lies partly in perspective: the ability to see the broader landscape a research question traverses alongside the question itself. When we feel lost in our academic work, we're often zoomed in too close, fixated on immediate concerns such as data collection, analysis, and writing without seeing their context.
 
-This wider view doesn't eliminate complexity, but it makes it navigable. Instead of reacting to each academic obstacle in isolation, we begin to recognize patterns and relationships. We see where our research stands and how it connects to the evolving body of knowledge it contributes to.
+This wider view doesn't eliminate complexity, but it makes it navigable. Instead of reacting to each academic obstacle in isolation, we begin to recognise patterns and relationships. We see where our research stands and how it connects to the evolving body of knowledge it contributes to.
 
 ## How to Recalibrate When You're Lost
 
 If being periodically lost is inevitable in the academic journey, what helps us find our way again? Here, ancient wisdom and modern psychology converge around several practices:
 
-**Cultivate Wonder Before Strategy.** When feeling lost in your research, your instinct is often to plan your way out, to strategize and problem-solve. But travelers know that orientation precedes navigation. Before asking "How do I get where I'm going?" ask, "What still genuinely fascinates me about this field? What questions continue to captivate me?" Wonder awakens the internal compass that strategy alone cannot provide.
+**Cultivate Wonder Before Strategy.** When feeling lost in your research, your instinct is often to plan your way out, to strategise and problem-solve. But travellers know that orientation precedes navigation. Before asking "How do I get where I'm going?" ask, "What still genuinely fascinates me about this field? What questions continue to captivate me?" Wonder awakens the internal compass that strategy alone cannot provide.
 
 **Embrace Uncertainty as Creative Space.** The pressure to demonstrate expertise can make scholarly uncertainty feel threatening. Yet innovation emerges precisely from what we don't yet know. Practice sitting with questions without immediately grasping for resolution. It's in this seemingly unproductive space that original insight often germinates.
 
-**Attend to Different Timescales.** The migrant focuses primarily on the immediate publication or deadline; the traveler considers multiple horizons simultaneously. When making research choices, ask beyond "What will this yield for my CV?" toward "What understanding am I contributing to my field? What questions might this open for future scholars?"
+**Attend to Different Timescales.** The migrant focuses primarily on the immediate publication or deadline; the traveller considers multiple horizons simultaneously. When making research choices, ask beyond "What will this yield for my CV?" toward "What understanding am I contributing to my field? What questions might this open for future scholars?"
 
 **Remember: No One Travels Alone.** Our most reliable navigation often comes through connections with mentors who've walked similar paths, colleagues who share our questions, and communities that remind us why our research matters. The myth of the solitary genius makes for good stories but poor science; meaningful discovery is nearly always a collaborative endeavour.
 
@@ -79,4 +79,4 @@ This wisdom resonates particularly in research and education, where authentic di
 
 What if feeling lost in your academic journey isn't a failure of navigation but an invitation to a more awakened scholarship? Perhaps being truly found isn't about arriving at some final conclusion where all questions cease. Perhaps it's about becoming more conscious of how we travel through knowledge: more intentional, more curious, and more alive to the journey itself.
 
-> In this light, the question transforms from a worried "Am I lost in my research?" to a more generative "How am I traveling through this one wild and precious intellectual life?" And that question might be the truest academic compass of all.
+> In this light, the question transforms from a worried "Am I lost in my research?" to a more generative one, borrowing Mary Oliver's phrase: "How am I travelling through this one wild and precious intellectual life?" And that question might be the truest academic compass of all.

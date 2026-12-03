@@ -2,19 +2,19 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { publications } from '../../data/site';
 
-const description = 'Publications and research outputs by Azeez Hamzat across collective intelligence, community knowledge, agriculture, climate equity, and governance.';
+const description = 'Publications by Azeez Hamzat: a book chapter on anticipatory innovation systems, a master’s thesis on farmers’ community knowledge, and work under review.';
 const publicationGroups = [
   {
-    eyebrow: 'Independent work',
-    title: 'Independent manuscripts',
-    description: 'Self-directed work developed outside my doctoral research, supervision, and institutional research programme.',
-    entries: publications.filter((publication) => publication.independent),
+    eyebrow: 'Research outputs',
+    title: 'Accepted and available',
+    description: 'A co-authored book chapter accepted for publication, and my master’s thesis, available open access.',
+    entries: publications.filter((publication) => !publication.independent),
   },
   {
-    eyebrow: 'Research outputs',
-    title: 'Published and forthcoming',
-    description: 'Peer-reviewed, preprint, and accepted work produced through earlier study and collaboration.',
-    entries: publications.filter((publication) => !publication.independent),
+    eyebrow: 'Independent work',
+    title: 'Under review',
+    description: 'Self-directed work developed outside my doctoral research, supervision, and institutional research programme. Details will be shared once the editorial process is complete.',
+    entries: publications.filter((publication) => publication.independent),
   },
 ];
 ---
@@ -22,8 +22,8 @@ const publicationGroups = [
 <BaseLayout title="Publications" description={description} canonical="/publications/">
   <header class="page-hero shell">
     <p class="eyebrow">Publications and outputs</p>
-    <h1 class="page-title">Research made <span class="accent">shareable</span></h1>
-    <p class="lede">Published, forthcoming, and independently conducted work across community knowledge, collective intelligence, agricultural systems, climate equity, and anticipatory governance.</p>
+    <h1 class="page-title">Work in print and <span class="accent">in progress</span></h1>
+    <p class="lede">An accepted chapter on anticipatory innovation systems in Africa, my master’s thesis on community knowledge in farming, and an independent manuscript currently under review.</p>
   </header>
 
   <section class="section publication-section">
@@ -36,9 +36,8 @@ const publicationGroups = [
             <p>{group.description}</p>
           </div>
           <div class="publication-list">
-            {group.entries.map((publication, index) => (
+            {group.entries.map((publication) => (
               <article>
-                <div class="pub-index">{String(index + 1).padStart(2, '0')}</div>
                 <div class="pub-copy">
                   <div class="pub-meta"><span>{publication.year}</span><span>{publication.type}</span></div>
                   <h3>{publication.title}</h3>
@@ -72,8 +71,7 @@ const publicationGroups = [
   .group-heading h2 { grid-column: 1; margin: 1rem 0 0; font-family: var(--serif); font-size: clamp(2rem, 4vw, 3.6rem); font-weight: 400; letter-spacing: -.035em; line-height: 1.05; }
   .group-heading > p:last-child { grid-column: 2; grid-row: 1 / span 2; max-width: 620px; margin: 0; color: var(--ink-soft); }
   .publication-list { border-top: 1px solid var(--line); }
-  .publication-list article { display: grid; grid-template-columns: 100px minmax(0, 1fr); gap: clamp(2rem, 4vw, 4.5rem); padding: clamp(2.25rem, 4vw, 3.5rem) 0; border-bottom: 1px solid var(--line); }
-  .pub-index { color: var(--gold-strong); font-family: var(--serif); font-size: 2.8rem; }
+  .publication-list article { display: block; padding: clamp(2.25rem, 4vw, 3.5rem) 0; border-bottom: 1px solid var(--line); }
   .pub-meta { display: flex; gap: .8rem; color: var(--ink-muted); font-family: var(--mono); font-size: .75rem; letter-spacing: .07em; text-transform: uppercase; }
   .pub-meta span + span::before { content: '·'; margin-right: .8rem; }
   .pub-copy h3 { max-width: 900px; margin: 1.1rem 0 .9rem; font-family: var(--serif); font-size: clamp(1.95rem, 3.6vw, 3.2rem); font-weight: 400; letter-spacing: -.03em; line-height: 1.15; }
@@ -87,5 +85,5 @@ const publicationGroups = [
   .profile-links a { padding: 1.4rem 0; display: flex; justify-content: space-between; gap: 1.5rem; border-bottom: 1px solid var(--line); text-decoration: none; }
   .profile-links span { font-family: var(--serif); font-size: 1.35rem; }
   .profile-links b { color: var(--gold-strong); font-size: .84rem; font-weight: 500; }
-  @media (max-width: 720px) { .group-heading, .publication-list article, .profiles-grid { grid-template-columns: 1fr; gap: 1rem; } .group-heading .eyebrow, .group-heading h2, .group-heading > p:last-child { grid-column: 1; grid-row: auto; } .pub-index { font-size: 2rem; } .profile-links a { flex-direction: column; gap: .2rem; } }
+  @media (max-width: 720px) { .group-heading, .publication-list article, .profiles-grid { grid-template-columns: 1fr; gap: 1rem; } .group-heading .eyebrow, .group-heading h2, .group-heading > p:last-child { grid-column: 1; grid-row: auto; } .profile-links a { flex-direction: column; gap: .2rem; } }
 </style>

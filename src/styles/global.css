@@ -183,13 +183,8 @@ button, input { font: inherit; }
 }
 .theme-toggle, .menu-toggle { width: 40px; border-radius: 50%; }
 .theme-toggle:hover, .theme-toggle:focus-visible, .menu-toggle:hover, .menu-toggle:focus-visible { border-color: var(--line); background: var(--surface); }
-.theme-glyph {
-  color: var(--gold-strong);
-  font-family: 'Apple Symbols', 'Segoe UI Symbol', sans-serif;
-  font-size: 1.25rem;
-  line-height: 1;
-}
-.theme-glyph-moon { display: none; font-size: 1.35rem; transform: translateY(-1px); }
+.theme-glyph { display: block; color: var(--gold-strong); }
+.theme-glyph-moon { display: none; }
 :root[data-theme='light'] .theme-glyph-sun { display: none; }
 :root[data-theme='light'] .theme-glyph-moon { display: block; }
 .menu-toggle { display: none; }

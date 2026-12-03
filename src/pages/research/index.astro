@@ -16,7 +16,7 @@ const description = 'Research by Azeez Hamzat on collective intelligence, distri
   <section class="section research-map">
     <div class="shell research-grid">
       <h2 class="sr-only">Research questions</h2>
-      {researchQuestions.map((question, index) => <ResearchCard {...question} index={index + 1} />)}
+      {researchQuestions.map((question) => <ResearchCard {...question} />)}
     </div>
   </section>
 
@@ -48,7 +48,7 @@ const description = 'Research by Azeez Hamzat on collective intelligence, distri
           <div><h3>The work</h3><p>I designed and conducted a community knowledge-based assessment of smallholder farmers’ perceptions of cluster farming in southwestern Nigeria, combining qualitative and quantitative evidence.</p></div>
           <div><h3>Why it matters</h3><p>Institutional assessments often treat farmer reluctance as an information deficit. Community knowledge reveals a more complex picture shaped by trust, risk, memory, local conditions, and previous collective arrangements.</p></div>
         </div>
-        <div class="button-row"><a class="button button-primary" href="https://doi.org/10.5281/zenodo.7678799" target="_blank" rel="noreferrer">Read the research paper</a></div>
+        <div class="button-row"><a class="button button-primary" href="https://doi.org/10.5281/zenodo.7678799" target="_blank" rel="noreferrer">Read the thesis</a></div>
       </div>
     </div>
   </section>
@@ -84,14 +84,30 @@ const description = 'Research by Azeez Hamzat on collective intelligence, distri
     </div>
   </section>
 
+  <section class="section" id="computational-work">
+    <div class="shell study-grid">
+      <div class="study-index"><span>05</span><p>Computational work</p></div>
+      <div class="study-main">
+        <p class="eyebrow">Master’s projects · 2020 to 2022</p>
+        <h2>Models and text as evidence</h2>
+        <p class="study-lede">Alongside fieldwork, my master’s training at Mohammed VI Polytechnic University included two computational projects.</p>
+        <div class="study-columns">
+          <div><h3>Misinformation in networks</h3><p>I built an agent-based model of how misinformation evolves as it spreads through social networks.</p></div>
+          <div><h3>Climate-technology discourse</h3><p>I carried out an exploratory corpus analysis of 607 articles on climate technology, using word embeddings, sentiment analysis, and factor analysis, and compared the patterns with global emissions data.</p></div>
+        </div>
+        <div class="method-row"><span>Agent-based modelling</span><span>Natural language processing</span><span>Python</span><span>R</span></div>
+      </div>
+    </div>
+  </section>
+
   <section class="section methods-section">
     <div class="shell methods-grid">
       <div><p class="eyebrow">How I work</p><h2 class="section-title">Methods in conversation</h2></div>
       <div class="methods-list">
-        <div><span>01</span><h3>Participatory research</h3><p>Working with communities to surface experience, interpretation, and knowledge that formal measures can overlook.</p></div>
-        <div><span>02</span><h3>Computational inquiry</h3><p>Using Python, R, data analysis, NLP, and agent-based models to explore patterns and mechanisms.</p></div>
-        <div><span>03</span><h3>Systems thinking</h3><p>Studying outcomes as products of relationships, structures, feedback, and context rather than isolated variables.</p></div>
-        <div><span>04</span><h3>Fieldwork</h3><p>Keeping research grounded in the realities, histories, constraints, and practical judgments of people involved.</p></div>
+        <div><h3>Participatory research</h3><p>Working with communities to surface experience, interpretation, and knowledge that formal measures can overlook.</p></div>
+        <div><h3>Computational inquiry</h3><p>Using Python, R, data analysis, NLP, and agent-based models to explore patterns and mechanisms.</p></div>
+        <div><h3>Systems thinking</h3><p>Studying outcomes as products of relationships, structures, feedback, and context rather than isolated variables.</p></div>
+        <div><h3>Fieldwork</h3><p>Keeping research grounded in the realities, histories, constraints, and practical judgments of people involved.</p></div>
       </div>
     </div>
   </section>
@@ -116,11 +132,10 @@ const description = 'Research by Azeez Hamzat on collective intelligence, distri
   .methods-section { background: linear-gradient(180deg, var(--bg), var(--surface)); }
   .methods-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: clamp(3rem, 6vw, 5.5rem); }
   .methods-list { border-top: 1px solid var(--line); }
-  .methods-list > div { display: grid; grid-template-columns: 50px 190px 1fr; gap: 1.5rem; padding: 1.6rem 0; border-bottom: 1px solid var(--line); }
-  .methods-list span { color: var(--gold-strong); font-family: var(--mono); font-size: .75rem; }
+  .methods-list > div { display: grid; grid-template-columns: 190px 1fr; gap: 1.5rem; padding: 1.6rem 0; border-bottom: 1px solid var(--line); }
   .methods-list h3, .methods-list p { margin: 0; }
   .methods-list h3 { font-family: var(--serif); font-size: 1.35rem; font-weight: 400; }
   .methods-list p { color: var(--ink-soft); font-size: .95rem; line-height: 1.62; }
   @media (max-width: 800px) { .research-grid, .study-columns, .methods-grid { grid-template-columns: 1fr; } .study-grid { grid-template-columns: 1fr; gap: 1.2rem; } .study-index { display: flex; align-items: baseline; gap: 1rem; } .study-index span { font-size: 2rem; } }
-  @media (max-width: 560px) { .methods-list > div { grid-template-columns: 35px 1fr; } .methods-list p { grid-column: 2; } }
+  @media (max-width: 560px) { .methods-list > div { grid-template-columns: 1fr; gap: .5rem; } }
 </style>

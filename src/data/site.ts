@@ -59,7 +59,7 @@ export const publications = [
   {
     year: '2026',
     type: 'Manuscript under review',
-    title: 'Four Decades of Greenhouse Gas Emissions in Africa (1970–2024): Structural Trends, Sub-Regional Divergence, and the Case for Climate Equity',
+    title: 'Five Decades of Greenhouse Gas Emissions in Africa (1970–2024): Structural Trends, Sub-Regional Divergence, and the Case for Climate Equity',
     authors: 'Hamzat, A. A.',
     venue: 'Independent research project',
     description: 'A self-directed research manuscript submitted for publication. Its analysis and findings are not being shared publicly while the editorial process is ongoing.',

@@ -95,7 +95,7 @@ export const education = [
 // Accounts for optional outside services. Leave a value empty and that feature stays off.
 export const services = {
   // Buttondown username: shows the "new essays by email" form on essays and the Writing page.
-  buttondownUsername: '',
+  buttondownUsername: 'azeez',
   // GoatCounter site code (the part before .goatcounter.com): turns on private, cookie-free visitor counts.
   goatcounterCode: '',
 };

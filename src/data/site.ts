@@ -82,7 +82,7 @@ export const education = [
     period: '2020 to 2022',
     degree: 'MSc, Collective Intelligence',
     institution: 'Mohammed VI Polytechnic University · Morocco',
-    note: 'Ibn Rochd Excellence Scholarship. Thesis on community knowledge in Nigerian farming communities.',
+    note: 'Ibn Rochd Excellence Scholarship. Thesis on community knowledge in Nigerian farming communities, supervised by Mark Klein.',
   },
   {
     period: '2009 to 2014',

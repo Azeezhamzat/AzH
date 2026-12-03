@@ -232,7 +232,7 @@ add_entry(
 add_section_heading(document, "Publications and research outputs")
 add_entry(
     document,
-    "Four Decades of Greenhouse Gas Emissions in Africa (1970-2024): Structural Trends, Sub-Regional Divergence, and the Case for Climate Equity",
+    "Five Decades of Greenhouse Gas Emissions in Africa (1970-2024): Structural Trends, Sub-Regional Divergence, and the Case for Climate Equity",
     "Submitted manuscript, 2026",
     "Hamzat, A. A. | Independent research",
     "Details withheld while the editorial process is ongoing.",

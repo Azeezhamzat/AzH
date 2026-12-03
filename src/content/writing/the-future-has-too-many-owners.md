@@ -41,11 +41,11 @@ It is enclosed when a shared model becomes proprietary. It is depleted when cont
 
 This commons is also generative. A farmer’s memory of an unusual season may alter a climate model. A competitor’s objection may expose an assumption hidden inside a technological road map. A community’s refusal may reveal a social cost absent from an economic forecast. Each contribution enlarges the field of possible action.
 
-Coopetition lives inside this uneasy arrangement: participants need one another to see further, while staying alert to the advantage created by whatever comes into view.
+Coopetition lives inside this uneasy arrangement. Participants need one another to see further. They remain alert to the advantage created by whatever comes into view.
 
 ## The race to make a future feel inevitable
 
-Forecasts appear to describe what lies ahead, but they also organise behaviour in the present.
+Forecasts appear to describe what lies ahead. They also organise behaviour in the present.
 
 When a government announces that automated agriculture will define the next decade, universities design programmes around it. Investors search for suitable companies. Public agencies purchase equipment. Young researchers learn which proposals sound fundable. Each decision makes the announced future easier to reach. The forecast gathers evidence from the movement it helped produce.
 
@@ -57,7 +57,7 @@ The most successful future can win long before it arrives.
 
 ## When one horizon fills the sky
 
-Shared expectations make coordination possible, and they can also produce collective blindness.
+Shared expectations make coordination possible. They can also produce collective blindness.
 
 Picture the drought council reaching agreement around a single model. The map is elegant. Its colours move cleanly from yellow to red. Every participant can take it back to their organisation and begin planning. The room feels productive.
 
@@ -69,13 +69,13 @@ Coopetition becomes extractive under these conditions. Less powerful participant
 
 ## Rules for sharing tomorrow
 
-An anticipatory commons needs institutions suited to disagreement. Cooperation supplies the shared view, competition tests its boundaries, and good governance keeps both productive.
+An anticipatory commons needs institutions suited to disagreement. Cooperation supplies the shared view. Competition tests its boundaries. Good governance keeps both forces productive.
 
 ### Every contributor keeps a window
 
 People who contribute knowledge should retain meaningful access to what their knowledge creates. Access includes the finished forecast, the assumptions inside it, and the ability to challenge how it is used. A farmer whose observations train a model should be able to see the recommendation delivered to the ministry. A community mapped as vulnerable should be able to question the definition of vulnerability.
 
-Reciprocity gives the commons a memory: contributors learn that sharing knowledge expands their agency, and trust accumulates over time.
+Reciprocity gives the commons a memory. Contributors learn that sharing knowledge expands their agency. Trust becomes cumulative.
 
 ### Every forecast carries an expiry date
 

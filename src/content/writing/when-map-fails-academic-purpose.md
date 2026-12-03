@@ -79,4 +79,4 @@ This wisdom resonates particularly in research and education, where authentic di
 
 What if feeling lost in your academic journey isn't a failure of navigation but an invitation to a more awakened scholarship? Perhaps being truly found isn't about arriving at some final conclusion where all questions cease. Perhaps it's about becoming more conscious of how we travel through knowledge: more intentional, more curious, and more alive to the journey itself.
 
-> In this light, the question transforms from a worried "Am I lost in my research?" to a more generative one, borrowing Mary Oliver's phrase: "How am I travelling through this one wild and precious intellectual life?" And that question might be the truest academic compass of all.
+> In this light, the question transforms from a worried "Am I lost in my research?" to a more generative "How am I travelling through this one wild and precious intellectual life?" (with thanks to Mary Oliver for the phrase) And that question might be the truest academic compass of all.

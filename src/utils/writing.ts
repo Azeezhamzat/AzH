@@ -23,13 +23,14 @@ export const descriptionRepeatsOpening = (description: string, markdown = '') =>
 
 interface Essay { id: string; data: { category: string; tags: string[]; published: Date } }
 
-/** Essays to suggest after this one: same category first, then shared tags, then the most recent. */
+/** Essays to suggest after this one: same category first, then shared tags, then those written closest in time. */
 export const relatedEssays = <T extends Essay>(current: T, all: T[], count = 3): T[] => {
   const score = (other: T) =>
     (other.data.category === current.data.category ? 10 : 0) +
     other.data.tags.filter((tag) => current.data.tags.includes(tag)).length;
+  const distance = (other: T) => Math.abs(other.data.published.valueOf() - current.data.published.valueOf());
   return all
     .filter((other) => other.id !== current.id)
-    .sort((a, b) => score(b) - score(a) || b.data.published.valueOf() - a.data.published.valueOf())
+    .sort((a, b) => score(b) - score(a) || distance(a) - distance(b))
     .slice(0, count);
 };

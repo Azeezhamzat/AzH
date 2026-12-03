@@ -2,6 +2,7 @@
 import '../styles/global.css';
 import SiteHeader from '../components/SiteHeader.astro';
 import SiteFooter from '../components/SiteFooter.astro';
+import { services } from '../data/site';
 
 interface Props {
   title?: string;
@@ -31,6 +32,22 @@ const fullTitle = title === 'Azeez Hamzat' ? 'Azeez Hamzat | Collective Intellig
 const canonicalUrl = new URL(canonical, Astro.site);
 const resolvedImage = image === undefined ? '/og.jpg' : image;
 const imageUrl = resolvedImage ? new URL(resolvedImage, Astro.site) : null;
+
+// Outside services are allowed only when their account is set in src/data/site.ts.
+const goatcounterCode = services.goatcounterCode.trim();
+const counterHost = goatcounterCode ? `https://${goatcounterCode}.goatcounter.com` : '';
+const contentSecurityPolicy = [
+  "default-src 'self'",
+  "base-uri 'self'",
+  "object-src 'none'",
+  `script-src 'self' 'unsafe-inline'${goatcounterCode ? ' https://gc.zgo.at' : ''}`,
+  "style-src 'self' 'unsafe-inline'",
+  `img-src 'self' data:${counterHost ? ` ${counterHost}` : ''}`,
+  "font-src 'self'",
+  `connect-src 'self'${counterHost ? ` ${counterHost}` : ''}`,
+  `form-action 'self'${services.buttondownUsername.trim() ? ' https://buttondown.com' : ''}`,
+  'upgrade-insecure-requests',
+].join('; ');
 ---
 
 <!doctype html>
@@ -42,7 +59,7 @@ const imageUrl = resolvedImage ? new URL(resolvedImage, Astro.site) : null;
     <meta name="theme-color" content="#1b201e" data-theme-color />
     <meta name="author" content="Azeez Adewale Hamzat" />
     <meta name="referrer" content="strict-origin-when-cross-origin" />
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; form-action 'self'; upgrade-insecure-requests" />
+    <meta http-equiv="Content-Security-Policy" content={contentSecurityPolicy} />
     {robots && <meta name="robots" content={robots} />}
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
@@ -79,6 +96,7 @@ const imageUrl = resolvedImage ? new URL(resolvedImage, Astro.site) : null;
         }
       })();
     </script>
+    {goatcounterCode && <script is:inline async data-goatcounter={`https://${goatcounterCode}.goatcounter.com/count`} src="https://gc.zgo.at/count.js"></script>}
     <slot name="head" />
   </head>
   <body>

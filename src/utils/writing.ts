@@ -20,3 +20,16 @@ const firstWords = (text: string, count = 12) =>
 /** True when the essay opens with the same words as its description, so the page need not print both. */
 export const descriptionRepeatsOpening = (description: string, markdown = '') =>
   firstWords(description) === firstWords(markdown);
+
+interface Essay { id: string; data: { category: string; tags: string[]; published: Date } }
+
+/** Essays to suggest after this one: same category first, then shared tags, then the most recent. */
+export const relatedEssays = <T extends Essay>(current: T, all: T[], count = 3): T[] => {
+  const score = (other: T) =>
+    (other.data.category === current.data.category ? 10 : 0) +
+    other.data.tags.filter((tag) => current.data.tags.includes(tag)).length;
+  return all
+    .filter((other) => other.id !== current.id)
+    .sort((a, b) => score(b) - score(a) || b.data.published.valueOf() - a.data.published.valueOf())
+    .slice(0, count);
+};

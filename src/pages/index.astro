@@ -5,7 +5,7 @@ import ConstellationFeature from '../components/ConstellationFeature.astro';
 import WritingCard from '../components/WritingCard.astro';
 import Subscribe from '../components/Subscribe.astro';
 import { getCollection } from 'astro:content';
-import { contactEmail, education, publications, researchQuestions } from '../data/site';
+import { education, publications, researchQuestions } from '../data/site';
 import { readingTime } from '../utils/writing';
 import { Picture } from 'astro:assets';
 import portrait from '../assets/profile.jpg';
@@ -173,9 +173,7 @@ const recentWriting = (await getCollection('writing'))
       <div><p class="eyebrow">Contact</p><h2 class="section-title">Let’s think together</h2></div>
       <div>
         <p class="contact-lede">I’m interested in thoughtful conversations about collective intelligence, agricultural knowledge systems, responsible technology, and cross-cultural research collaboration.</p>
-        <a class="contact-email" href="#contact" data-email-user={contactEmail.user} data-email-domain={contactEmail.domain} data-email-show>{contactEmail.user} [at] {contactEmail.domain}</a>
         <div class="contact-links">
-          <button type="button" class="copy-email" data-copy-email>Copy email</button>
           <a href="https://www.linkedin.com/in/azeezhamzat" target="_blank" rel="noreferrer">LinkedIn</a>
           <a href="https://orcid.org/0009-0007-8804-0283" target="_blank" rel="noreferrer">ORCID</a>
           <a href="https://scholar.google.com/citations?user=6CErkzgAAAAJ" target="_blank" rel="noreferrer">Google Scholar</a>
@@ -184,26 +182,6 @@ const recentWriting = (await getCollection('writing'))
       </div>
     </div>
   </section>
-  <script>
-    // Email links need a mail app; copying the address works for everyone.
-    for (const button of document.querySelectorAll<HTMLButtonElement>('[data-copy-email]')) {
-      button.addEventListener('click', async () => {
-        const link = document.querySelector<HTMLAnchorElement>('.contact-email');
-        const address = link ? `${link.dataset.emailUser}@${link.dataset.emailDomain}` : '';
-        try {
-          await navigator.clipboard.writeText(address);
-          button.textContent = 'Copied';
-        } catch {
-          const range = document.createRange();
-          range.selectNodeContents(document.querySelector('.contact-email') as Node);
-          getSelection()?.removeAllRanges();
-          getSelection()?.addRange(range);
-          button.textContent = 'Selected';
-        }
-        setTimeout(() => { button.textContent = 'Copy email'; }, 2000);
-      });
-    }
-  </script>
 </BaseLayout>
 
 <style>
@@ -234,10 +212,7 @@ const recentWriting = (await getCollection('writing'))
   .contact-section { background: var(--surface); }
   .contact-grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: clamp(3rem, 6vw, 5.5rem); }
   .contact-lede { max-width: 650px; margin: .2rem 0 2rem; color: var(--ink-soft); font-size: 1.05rem; }
-  .contact-email { font-family: var(--serif); font-size: clamp(1.45rem, 3vw, 2.5rem); color: var(--gold-strong); overflow-wrap: anywhere; }
-  .copy-email { padding: 0; border: 0; background: none; color: inherit; cursor: pointer; font: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .22em; }
-  .copy-email:hover, .copy-email:focus-visible { color: var(--gold-strong); }
-  .contact-links { display: flex; flex-wrap: wrap; gap: 1rem 1.5rem; margin-top: 2rem; color: var(--ink-soft); font-size: .9rem; }
+  .contact-links { display: flex; flex-wrap: wrap; gap: 1rem 1.5rem; margin-top: 0; color: var(--ink-soft); font-size: .9rem; }
   .contact-links a:hover { color: var(--gold-strong); }
   @media (max-width: 900px) { .writing-grid { grid-template-columns: 1fr 1fr; } .split-heading, .contact-grid { grid-template-columns: 1fr; } .publication-row { grid-template-columns: 80px minmax(0,1fr); } .publication-action { grid-column: 2; justify-content: flex-start; } }
   @media (max-width: 680px) { .research-grid, .writing-grid { grid-template-columns: 1fr; } .publication-row { grid-template-columns: 1fr; gap: .8rem; } .publication-action { grid-column: auto; } .education-row { grid-template-columns: 1fr; gap: .6rem; } }

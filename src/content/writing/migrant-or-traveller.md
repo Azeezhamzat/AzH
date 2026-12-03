@@ -69,4 +69,4 @@ Maybe that's the real insight: the difference between migrating and travelling i
 
 ---
 
-*This piece draws on my experience moving between Nigeria and Morocco. If you've navigated similar transitions, between countries, careers, or identities, I'd like to hear about them. Reach out via <a href="mailto:azeezhamzat3@gmail.com">email</a> or on <a href="https://linkedin.com/in/azeezhamzat" target="_blank" rel="noopener noreferrer">LinkedIn</a>.*
+*This piece draws on my experience moving between Nigeria and Morocco. If you've navigated similar transitions, between countries, careers, or identities, I'd like to hear about them. Reach out via <a href="/#contact" data-email-user="azeezhamzat3" data-email-domain="gmail.com">email</a> or on <a href="https://linkedin.com/in/azeezhamzat" target="_blank" rel="noopener noreferrer">LinkedIn</a>.*

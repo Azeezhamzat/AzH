@@ -97,5 +97,5 @@ export const services = {
   // Buttondown username: shows the "new essays by email" form on essays and the Writing page.
   buttondownUsername: 'azeez',
   // GoatCounter site code (the part before .goatcounter.com): turns on private, cookie-free visitor counts.
-  goatcounterCode: '',
+  goatcounterCode: 'azeezhamzat',
 };

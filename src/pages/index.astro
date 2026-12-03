@@ -173,9 +173,9 @@ const recentWriting = (await getCollection('writing'))
       <div><p class="eyebrow">Contact</p><h2 class="section-title">Let’s think together</h2></div>
       <div>
         <p class="contact-lede">I’m interested in thoughtful conversations about collective intelligence, agricultural knowledge systems, responsible technology, and cross-cultural research collaboration.</p>
-        <a class="contact-email" href={`mailto:${contactEmail}`}>Email Azeez</a>
-        <p class="contact-address"><span>{contactEmail}</span> <button type="button" class="copy-email" data-copy-email={contactEmail}>Copy</button></p>
+        <a class="contact-email" href={`mailto:${contactEmail}`}>{contactEmail}</a>
         <div class="contact-links">
+          <button type="button" class="copy-email" data-copy-email={contactEmail}>Copy email</button>
           <a href="https://www.linkedin.com/in/azeezhamzat" target="_blank" rel="noreferrer">LinkedIn</a>
           <a href="https://orcid.org/0009-0007-8804-0283" target="_blank" rel="noreferrer">ORCID</a>
           <a href="https://scholar.google.com/citations?user=6CErkzgAAAAJ" target="_blank" rel="noreferrer">Google Scholar</a>
@@ -194,12 +194,12 @@ const recentWriting = (await getCollection('writing'))
           button.textContent = 'Copied';
         } catch {
           const range = document.createRange();
-          range.selectNodeContents(button.previousElementSibling as Node);
+          range.selectNodeContents(document.querySelector('.contact-email') as Node);
           getSelection()?.removeAllRanges();
           getSelection()?.addRange(range);
           button.textContent = 'Selected';
         }
-        setTimeout(() => { button.textContent = 'Copy'; }, 2000);
+        setTimeout(() => { button.textContent = 'Copy email'; }, 2000);
       });
     }
   </script>
@@ -233,10 +233,9 @@ const recentWriting = (await getCollection('writing'))
   .contact-section { background: var(--surface); }
   .contact-grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: clamp(3rem, 6vw, 5.5rem); }
   .contact-lede { max-width: 650px; margin: .2rem 0 2rem; color: var(--ink-soft); font-size: 1.05rem; }
-  .contact-email { font-family: var(--serif); font-size: clamp(1.6rem, 3.5vw, 3rem); color: var(--gold-strong); }
-  .contact-address { display: flex; flex-wrap: wrap; align-items: center; gap: .7rem; margin: .8rem 0 0; color: var(--ink-soft); font-family: var(--mono); font-size: .9rem; }
-  .copy-email { padding: .3rem .75rem; border: 1px solid var(--line); border-radius: 99px; background: transparent; color: var(--ink-soft); cursor: pointer; font: inherit; font-size: .78rem; }
-  .copy-email:hover, .copy-email:focus-visible { border-color: var(--gold); color: var(--gold-strong); }
+  .contact-email { font-family: var(--serif); font-size: clamp(1.45rem, 3vw, 2.5rem); color: var(--gold-strong); overflow-wrap: anywhere; }
+  .copy-email { padding: 0; border: 0; background: none; color: inherit; cursor: pointer; font: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .22em; }
+  .copy-email:hover, .copy-email:focus-visible { color: var(--gold-strong); }
   .contact-links { display: flex; flex-wrap: wrap; gap: 1rem 1.5rem; margin-top: 2rem; color: var(--ink-soft); font-size: .9rem; }
   .contact-links a:hover { color: var(--gold-strong); }
   @media (max-width: 900px) { .writing-grid { grid-template-columns: 1fr 1fr; } .split-heading, .contact-grid { grid-template-columns: 1fr; } .publication-row { grid-template-columns: 80px minmax(0,1fr); } .publication-action { grid-column: 2; justify-content: flex-start; } }

@@ -10,10 +10,19 @@ const year = new Date().getFullYear();
       <p class="footer-statement">How can groups make better decisions without losing the knowledge that makes them diverse?</p>
     </div>
     <div class="footer-meta">
-      <a href={`mailto:${contactEmail}`}>Email</a>
+      <a href="/#contact" data-email-user={contactEmail.user} data-email-domain={contactEmail.domain}>Email</a>
       <a href="https://www.linkedin.com/in/azeezhamzat" target="_blank" rel="noreferrer">LinkedIn</a>
       <a href="https://orcid.org/0009-0007-8804-0283" target="_blank" rel="noreferrer">ORCID</a>
       <span>© {year} Azeez Adewale Hamzat</span>
     </div>
   </div>
 </footer>
+
+<script>
+  // Join the address in the browser, so it is never written out in the page source.
+  for (const link of document.querySelectorAll<HTMLAnchorElement>('[data-email-user]')) {
+    const address = `${link.dataset.emailUser}@${link.dataset.emailDomain}`;
+    link.href = `mailto:${address}`;
+    if (link.hasAttribute('data-email-show')) link.textContent = address;
+  }
+</script>

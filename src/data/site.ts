@@ -100,4 +100,6 @@ export const services = {
   goatcounterCode: 'azeezhamzat',
 };
 
-export const contactEmail = 'azeezhamzat3@gmail.com';
+// Kept in two parts so the full address never appears in the page source, where spam bots look.
+// The footer script joins them in the visitor's browser (any element with data-email-user).
+export const contactEmail = { user: 'azeezhamzat3', domain: 'gmail.com' };

@@ -1,10 +1,10 @@
 export const researchQuestions = [
   {
     title: 'How do groups preserve difference while deciding together?',
-    summary: 'My doctoral research examines information diversity, independent judgement, influence, and collective accuracy, including when groups use AI systems.',
+    summary: 'My doctoral research examines information diversity, independent judgement, influence, and collective accuracy in group decision-making, including when AI becomes part of the process.',
     status: 'Doctoral research',
     tags: ['Collective intelligence', 'Group decision-making'],
-    href: '/research/#ai-and-groups',
+    href: '/research/#doctoral-research',
   },
   {
     title: 'What do farmers know that institutions do not?',
@@ -74,9 +74,9 @@ export const publications = [
 export const education = [
   {
     period: '2025 to present',
-    degree: 'PhD, AI-facilitated Collective Intelligence',
+    degree: 'PhD, Collective Intelligence and Group Decision-Making',
     institution: 'TCD-TUD SOHAM Centre · Dublin',
-    note: 'Doctoral fellowship investigating how AI affects group decision-making, information diversity, and collective accuracy.',
+    note: 'Doctoral fellowship examining information diversity, influence, and collective accuracy in group decision-making, including when AI becomes part of the process.',
   },
   {
     period: '2020 to 2022',
